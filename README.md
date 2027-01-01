@@ -5,6 +5,14 @@ QRCode-enhanced.js is a javascript plugin that modifies the behaviour of QRCode.
 
 QRCode2.js is a javascript library that does the same as QRCode.js and QRCode-enhanced.js and even more, only that the function calls remains the same.
 
+## Fixed in QRCode2.js, still broken in the original
+
+- Text of 192 to 217 characters at level H (the default) threw "code length overflow" and drew nothing.
+- Emoji and rare characters such as 𨋢 came out unreadable.
+- The last 3 characters of capacity at each level could not be used.
+
+Run `node test.js` to check.
+
 ## Recommended New Usages (QRCode2.js)
 
 Replace qrcode.js / qrcode.min.js with qrcode2.js.
